@@ -8,7 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import { BookOpen, Mail, Lock, User, Loader2 } from "lucide-react";
 import { z } from "zod";
 
-const emailSchema = z.string().email("Please enter a valid email address");
+const emailSchema = z.string().trim().email("Please enter a valid email address");
 const passwordSchema = z.string().min(6, "Password must be at least 6 characters");
 
 const AuthPage = () => {
